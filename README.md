@@ -1,24 +1,72 @@
-# 💫 About Me:
-I'm currently working on UCC Solutions Engineer<br>i'm looking for more collaboration to help improve the future and gain experiences<br>i'm a devlopper as a hobby and passion<br>i'm learning a network automation tools<br>Ask me about Unified communiications, Automation programming, Telecoms and Networking<br>Fin Fact: "when we writes codes, only god and us, programmers, know how it works. after that Only god knows how it works".
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-dark.svg" alt="Mohammad Mouchane: Technical Project Manager & Solutions Architect. 36 countries, 5,000 voice users, 40 Ribbon SBCs, 300+ Teams Rooms, ~60 to 80% prevention score" width="100%">
+</picture>
 
+<p align="center">
+  <a href="https://mouchanee.ink"><img src="https://img.shields.io/badge/Portfolio-mouchanee.ink-0ea5e9?style=for-the-badge&labelColor=0b1220" alt="Portfolio"></a>
+  <a href="https://mouchanee.ink/blog/"><img src="https://img.shields.io/badge/Blog-Field%20notes-10b981?style=for-the-badge&labelColor=0b1220" alt="Blog"></a>
+  <a href="https://mouchanee.ink/cyber/"><img src="https://img.shields.io/badge/CyberPulse-Daily%20briefing-f59e0b?style=for-the-badge&labelColor=0b1220" alt="CyberPulse"></a>
+  <a href="https://www.linkedin.com/in/mouchanee"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1220" alt="LinkedIn"></a>
+</p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/Mouchanee) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Mouchanee) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Mouchane.ee) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Mouchanee) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/DespairRaven) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Mouchanee) 
+### `$ whoami`
 
-# 💻 Tech Stack:
-![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![OVH](https://img.shields.io/badge/ovh-%23123F6D.svg?style=for-the-badge&logo=ovh&logoColor=#123F6D) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![ANSIBLE](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![OpenSea](https://img.shields.io/badge/OpenSea-%232081E2.svg?style=for-the-badge&logo=opensea&logoColor=white) ![Plex](https://img.shields.io/badge/plex-%23E5A00D.svg?style=for-the-badge&logo=plex&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=DespairRaven&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=DespairRaven&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=DespairRaven&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+I deliver enterprise **collaboration and security projects** from pre-sales to production sign-off, as Technical Project Manager & Lead Implementation Engineer at an integrator in Casablanca.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- 📞 **Microsoft Teams Voice:** Teams Phone with Direct Routing for a multinational development bank, **36 countries, 5,000 users, 40 Ribbon SBCs**. SIP trunking, dial-plan normalization, TLS/SRTP, PSTN failover.
+- 🎥 **Microsoft Teams Rooms:** **300+ rooms** delivered, from HLD/LLD to UAT sign-off (Yealink, Poly, Sennheiser, Xilica, Kramer).
+- 🛡️ **Cybersecurity solutions delivery:** Picus Security (BAS), Netskope (SSE/ZTNA) and Zimperium (MTD), from pre-sales and deployment with the vendor to project management. Continuous validation took customers' prevention score from **~60% to ~80%** with the tools they already owned.
 
-### 😂 Random Dev Meme
-<img src='https://randommeme-five.vercel.app/' style="height: 400px;"/>
+### 🧭 What I'm building
 
----
-[![](https://visitcount.itsvg.in/api?id=DespairRaven&icon=6&color=1)](https://visitcount.itsvg.in)
+| Project | What it is |
+|---|---|
+| [**mouchanee.ink**](https://mouchanee.ink) | Portfolio + blog. Astro, Tailwind, strict CSP, auto-deployed by GitHub Actions. |
+| [**Field notes**](https://mouchanee.ink/blog/) | What breaks in real Teams Voice, Teams Rooms and security deployments, and what fixes it. Every Monday. |
+| [**Security, simply explained**](https://mouchanee.ink/blog/) | One security idea, one short story, no jargon. Every Tuesday. |
+| [**CyberPulse**](https://mouchanee.ink/cyber/) | Daily cybersecurity briefing in plain English, with a Pro view for CVEs and fixes. Published automatically every morning from CISA KEV and trusted sources. |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### ✍️ Latest posts
+
+<!-- BLOG-POST-LIST:START -->
+- [What is a SIEM? The castle, the guards and the fox](https://mouchanee.ink/blog/siem-explained-simply/)
+- [From 60% to 80%: what actually moved our customers' Picus prevention score](https://mouchanee.ink/blog/picus-prevention-score-60-to-80/)
+<!-- BLOG-POST-LIST:END -->
+
+### 🧰 Stack
+
+**Collaboration & voice**<br>
+![Microsoft Teams](https://img.shields.io/badge/Microsoft%20Teams-6264A7?style=flat-square&logo=microsoftteams&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white)
+![Entra ID](https://img.shields.io/badge/Entra%20ID-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Ribbon SBC](https://img.shields.io/badge/Ribbon%20SBC-1f2937?style=flat-square)
+![SIP](https://img.shields.io/badge/SIP%20%2F%20TLS%20%2F%20SRTP-1f2937?style=flat-square)
+![Teams Rooms](https://img.shields.io/badge/Teams%20Rooms%20%7C%20AV-1f2937?style=flat-square)
+
+**Security**<br>
+![Picus Security](https://img.shields.io/badge/Picus%20Security%20BAS-1f2937?style=flat-square)
+![Netskope](https://img.shields.io/badge/Netskope%20SSE%20%2F%20ZTNA-1f2937?style=flat-square)
+![Zimperium](https://img.shields.io/badge/Zimperium%20MTD-1f2937?style=flat-square)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-1f2937?style=flat-square)
+
+**Automation & web**<br>
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-1A1918?style=flat-square&logo=ansible&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+
+### 🎓 Background
+
+Network & telecom engineer (ENSA Marrakech, 2022) · AVIXA CTS · 🇲🇦 Arabic (native), French (fluent), English (professional)
+
+### 📫 Let's talk
+
+Teams Voice migrations, Teams Rooms at scale, or proving your security controls actually work: [LinkedIn](https://www.linkedin.com/in/mouchanee) · [mouchanee.ink](https://mouchanee.ink) · mouchanee@outlook.com
+
+<sub>No customer names, no vendor marketing. Field facts only.</sub>
