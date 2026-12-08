@@ -30,8 +30,8 @@ I deliver enterprise **collaboration and security projects** from pre-sales to p
 ### ✍️ Latest posts
 
 <!-- BLOG-POST-LIST:START -->
-- [From 60% to 80%: what actually moved our customers&#39; Picus prevention score](https://mouchanee.ink/blog/picus-prevention-score-60-to-80/)
 - [What is a SIEM? The castle, the guards and the fox](https://mouchanee.ink/blog/siem-explained-simply/)
+- [From 60% to 80%: what actually moved our customers&#39; Picus prevention score](https://mouchanee.ink/blog/picus-prevention-score-60-to-80/)
 <!-- BLOG-POST-LIST:END -->
 
 ### 🧰 Stack
